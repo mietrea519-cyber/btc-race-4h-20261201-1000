@@ -23,9 +23,8 @@ robust profit source is the drift itself, so this bot:
    about $0.17, so a whole window's trading overhead is ~$1.90 against the
    core's drift capture.
 
-Local simulation (exact fill model from the kit's harness source: 4 bps fee,
-2 bps slippage, constant-product impact): dev PnL **+$12.72**, 137 trades,
-max drawdown 3.7%.
+Official local grade (`grade-local --driver process` on the published dev
+kit): net PnL **+$12.72**, 137 trades, max drawdown 3.74%, return 1.27%.
 
 ## Files
 
